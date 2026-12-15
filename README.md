@@ -336,7 +336,7 @@ Open Power BI Desktop, choose **Get Data → MySQL database**, connect to `custo
 **Your Name**
 
 - LinkedIn: [Aravind S](https://www.linkedin.com/in/aravind-s-633881363/)
-- GitHub: [@your-username](https://github.com/your-username)
+- GitHub: [Aravind S](https://github.com/Aravindskms11)
 
 ---
 
