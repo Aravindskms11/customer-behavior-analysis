@@ -21,15 +21,15 @@ An end-to-end data analytics project that cleans a retail customer dataset in **
 3. [Dataset](#-dataset)
 4. [Tech Stack](#-tech-stack)
 5. [Project Workflow](#-project-workflow)
-6. [Step 1: Data Preparation in Python](#-step-1-data-preparation-in-python)
-7. [Step 2: SQL Analysis](#-step-2-sql-analysis)
-8. [Step 3: Power BI Dashboard](#-step-3-power-bi-dashboard)
-9. [Key Insights](#-key-insights)
-10. [Business Recommendations](#-business-recommendations)
-11. [Repository Structure](#-repository-structure)
-12. [How to Run This Project](#-how-to-run-this-project)
-13. [Future Improvements](#-future-improvements)
-14. [Author](#-author)
+   [Step 1: Data Preparation in Python](#-step-1-data-preparation-in-python)
+   [Step 2: SQL Analysis](#-step-2-sql-analysis)
+   [Step 3: Power BI Dashboard](#-step-3-power-bi-dashboard)
+6. [Key Insights](#-key-insights)
+7. [Business Recommendations](#-business-recommendations)
+8. [Repository Structure](#-repository-structure)
+9. [How to Run This Project](#-how-to-run-this-project)
+10. [Future Improvements](#-future-improvements)
+11. [Author](#-author)
 
 ---
 
@@ -335,7 +335,7 @@ Open Power BI Desktop, choose **Get Data → MySQL database**, connect to `custo
 
 **Your Name**
 
-- LinkedIn: [your-linkedin-url](https://www.linkedin.com/in/your-profile)
+- LinkedIn: [your-linkedin-url]([https://www.linkedin.com/in/your-profile](https://www.linkedin.com/in/aravind-s-633881363/))
 - GitHub: [@your-username](https://github.com/your-username)
 
 ---
