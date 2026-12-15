@@ -10,7 +10,7 @@
 
 An end-to-end data analytics project that cleans a retail customer dataset in **Python**, stores it in **MySQL**, answers business questions with **10 SQL queries**, and presents the findings in an interactive **Power BI dashboard**.
 
-![Customer Behavior Dashboard](Customer_Behavior_Dashboard.png)
+![Customer Behavior Dashboard](1.png)
 
 ---
 
